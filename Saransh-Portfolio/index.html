@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Saransh Swaraj | Aspiring Software Developer &amp; Frontend Engineer</title>
+  <meta name="description" content="Personal portfolio of Saransh Swaraj — Electronics &amp; Communication Engineering student at Haldia Institute of Technology, focused on Software Development, Frontend Engineering, and AI/ML." />
+  <meta name="keywords" content="Saransh Swaraj, Software Developer, Frontend Developer, AI ML Enthusiast, Computer Vision, JavaScript, Python, Java, Portfolio" />
+  <meta name="author" content="Saransh Swaraj" />
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Saransh Swaraj — Software Developer &amp; Frontend Engineer" />
+  <meta property="og:description" content="Building meaningful digital experiences through code, creativity and technology." />
+  <meta property="og:image" content="assets/images/profile.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Google Fonts: Space Grotesk & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Skip to Main Content for Keyboard Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- SECTION 1: FIXED NAVIGATION BAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="#home" class="brand" aria-label="Saransh Swaraj Home">
+        <span class="brand-logo" aria-hidden="true">SS</span>
+        <span class="brand-name">Saransh Swaraj</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Toggle color theme"
+          title="Switch between Dark and Light mode"
+        >
+          <!-- Sun Icon (shown in dark mode) -->
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon Icon (shown in light mode) -->
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 2: HERO SECTION -->
+    <section class="hero section" id="home" aria-labelledby="hero-heading">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-primary" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-secondary" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="status-pill animate-hero-1">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech ECE Undergraduate &bull; Class of 2027</span>
+          </div>
+
+          <p class="hero-role animate-hero-1">
+            Aspiring Software Developer &nbsp;|&nbsp; Frontend Developer &nbsp;|&nbsp; AI/ML Enthusiast
+          </p>
+
+          <h1 id="hero-heading" class="hero-title animate-hero-2">
+            Hi, I'm <span class="gradient-text">Saransh Swaraj.</span>
+          </h1>
+
+          <h2 class="hero-headline animate-hero-2">
+            Building meaningful digital experiences through code, creativity and technology.
+          </h2>
+
+          <p class="hero-description animate-hero-3">
+            I'm an Electronics and Communication Engineering student passionate about software development, web technologies and artificial intelligence. I enjoy solving problems, building interactive applications and transforming ideas into practical software solutions.
+          </p>
+
+          <div class="hero-cta-group animate-hero-4">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore My Work</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7"></line>
+                <polyline points="7 7 17 7 17 17"></polyline>
+              </svg>
+            </a>
+
+            <!-- Replace href with your final PDF resume path in assets/resume/ -->
+            <a href="assets/resume/Saransh_Swaraj_Resume_Placeholder.txt" download="Saransh_Swaraj_Resume" class="btn btn-secondary">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+
+            <a href="#contact" class="hero-text-link">
+              Let's Connect <span class="arrow" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual animate-hero-3">
+          <div class="profile-frame">
+            <div class="profile-ring" aria-hidden="true"></div>
+            <img
+              src="assets/images/profile.jpg"
+              alt="Portrait of Saransh Swaraj, Aspiring Software Developer"
+              class="profile-img"
+              width="320"
+              height="320"
+            />
+            <!-- Subtle Floating Technical Badges -->
+            <div class="floating-badge badge-top-left" aria-hidden="true">
+              <span class="code-tag">&lt;Frontend /&gt;</span>
+            </div>
+            <div class="floating-badge badge-bottom-right" aria-hidden="true">
+              <span class="code-tag">Python &bull; AI/ML</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-label">Scroll</span>
+      </a>
+    </section>
+
+    <!-- SECTION 3: ABOUT ME -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / Profile</span>
+          <h2 id="about-heading" class="section-title">Beyond the Code.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="about-lead">
+              I am an Electronics and Communication Engineering student at <strong>Haldia Institute of Technology</strong> with a strong interest in software engineering, modern web technologies, and emerging intelligent systems.
+            </p>
+            <p>
+              While my academic foundation trains me in hardware systems, signals, and engineering fundamentals, my core passion lies in writing clean software, building responsive user interfaces, and applying artificial intelligence and computer vision to solve practical problems.
+            </p>
+            <p>
+              I enjoy breaking down complex challenges into structured code, continuously strengthening my proficiency in Java, Python, and JavaScript, and collaborating on technical projects from initial concept to working prototype.
+            </p>
+
+            <blockquote class="personal-quote">
+              <p>
+                &ldquo;I believe technology becomes meaningful when it solves real problems. My goal is to combine engineering fundamentals with modern software technologies to build useful and impactful solutions.&rdquo;
+              </p>
+            </blockquote>
+          </div>
+
+          <div class="about-cards-grid reveal">
+            <article class="info-card">
+              <div class="info-card-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <h3>Education</h3>
+              <p>B.Tech in Electronics &amp; Communication Engineering at Haldia Institute of Technology (2023 &ndash; 2027).</p>
+            </article>
+
+            <article class="info-card">
+              <div class="info-card-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3>Technical Interests</h3>
+              <p>Software Engineering, Frontend Web Development, Backend APIs, Artificial Intelligence, and Computer Vision.</p>
+            </article>
+
+            <article class="info-card">
+              <div class="info-card-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="9" y1="3" x2="9" y2="21"></line>
+                </svg>
+              </div>
+              <h3>Problem Solving</h3>
+              <p>Translating real-world workflows into responsive web interfaces, vision pipelines, and practical applications.</p>
+            </article>
+
+            <article class="info-card">
+              <div class="info-card-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                </svg>
+              </div>
+              <h3>Continuous Learning</h3>
+              <p>Actively deepening skills in Data Structures, Algorithms, Object-Oriented Design, and full-stack architecture.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: TECHNICAL SKILLS -->
+    <section class="skills section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Capabilities</span>
+          <h2 id="skills-heading" class="section-title">My Technical Arsenal.</h2>
+          <p class="section-subtitle">
+            Core languages, web engineering technologies, AI frameworks, and developer tools I use to build software.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Frontend Development -->
+          <article class="skill-category-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+              <h3>Frontend Development</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">HTML5</li>
+              <li class="skill-tag">CSS3</li>
+              <li class="skill-tag">JavaScript (ES6+)</li>
+              <li class="skill-tag">Responsive Web Design</li>
+              <li class="skill-tag">DOM Manipulation</li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Programming Languages -->
+          <article class="skill-category-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </span>
+              <h3>Programming Languages</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Java</li>
+              <li class="skill-tag">Python</li>
+              <li class="skill-tag">JavaScript</li>
+            </ul>
+          </article>
+
+          <!-- Category 3: AI & Machine Learning -->
+          <article class="skill-category-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path>
+                  <path d="M16 14H8a4 4 0 0 0-4 4v2h16v-2a4 4 0 0 0-4-4z"></path>
+                </svg>
+              </span>
+              <h3>AI &amp; Computer Vision</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Machine Learning</li>
+              <li class="skill-tag">OpenCV</li>
+              <li class="skill-tag">MediaPipe</li>
+              <li class="skill-tag">Computer Vision</li>
+              <li class="skill-tag">Flask</li>
+            </ul>
+          </article>
+
+          <!-- Category 4: Developer Tools & CS Core -->
+          <article class="skill-category-card reveal">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </span>
+              <h3>Tools &amp; Core Fundamentals</h3>
+            </div>
+            <ul class="skill-tags">
+              <li class="skill-tag">Git</li>
+              <li class="skill-tag">GitHub</li>
+              <li class="skill-tag">VS Code</li>
+              <li class="skill-tag">Cursor AI</li>
+              <li class="skill-tag">DSA &amp; OOP</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Career Interests Bar -->
+        <div class="career-interests reveal">
+          <span class="interests-label">Focus Areas:</span>
+          <div class="interests-list">
+            <span>Software Engineering</span>
+            <span>Frontend Development</span>
+            <span>Web Development</span>
+            <span>Backend Development</span>
+            <span>Artificial Intelligence</span>
+            <span>Machine Learning</span>
+            <span>Computer Vision</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: FEATURED PROJECTS -->
+    <section class="projects section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-eyebrow">03 / Engineering Work</span>
+            <h2 id="projects-heading" class="section-title">Things I've Built.</h2>
+          </div>
+
+          <!-- Interactive Category Filter -->
+          <div class="project-filters" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+            <button type="button" class="filter-btn" data-filter="ai-cv">AI &amp; Computer Vision</button>
+            <button type="button" class="filter-btn" data-filter="web">Web Development</button>
+            <button type="button" class="filter-btn" data-filter="iot-ml">IoT &amp; ML</button>
+          </div>
+        </div>
+
+        <!-- Project Grid -->
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: EDUCATION -->
+    <section class="education section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Academics</span>
+          <h2 id="education-heading" class="section-title">Academic Background.</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <!-- Primary University Degree -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-badge">2023 &ndash; 2027 (Expected)</span>
+                  <h3>Bachelor of Technology (B.Tech)</h3>
+                  <p class="timeline-subtitle">Electronics and Communication Engineering</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="cgpa-pill">CGPA: 7.69 / 10</span>
+                </div>
+              </div>
+              <p class="timeline-institution">
+                Haldia Institute of Technology, Haldia, West Bengal
+              </p>
+
+              <div class="timeline-details">
+                <div class="detail-group">
+                  <h4>Relevant Coursework</h4>
+                  <p>Data Structures &amp; Algorithms, Object-Oriented Programming, Database Management Systems, Computer Networks, Digital Electronics, Microprocessors &amp; Embedded Systems.</p>
+                </div>
+                <div class="detail-group">
+                  <h4>Academic Highlights <span class="editable-hint">(Editable)</span></h4>
+                  <p>Active contributor in team software engineering projects including ClassPlus AI; building cross-disciplinary software and hardware prototypes.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Higher Secondary (Class XII) -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-badge">2023</span>
+                  <h3>Senior Secondary (Class XII &ndash; CBSE)</h3>
+                  <p class="timeline-subtitle">Science &amp; Mathematics</p>
+                </div>
+                <div class="timeline-meta">
+                  <span class="cgpa-pill">71.40%</span>
+                </div>
+              </div>
+              <p class="timeline-institution">Delhi Model Public School, Patna, Bihar</p>
+            </div>
+          </article>
+
+          <!-- Secondary (Class X) -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-badge">2021</span>
+                  <h3>Secondary School (Class X &ndash; CBSE)</h3>
+                </div>
+                <div class="timeline-meta">
+                  <span class="cgpa-pill">91.00%</span>
+                </div>
+              </div>
+              <p class="timeline-institution">Dr. D. Y. Patil Pushpalata Patil International School, Patna, Bihar</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: CERTIFICATIONS & ACHIEVEMENTS -->
+    <section class="credentials section" id="credentials" aria-labelledby="credentials-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Milestones</span>
+          <h2 id="credentials-heading" class="section-title">Learning Never Stops.</h2>
+          <p class="section-subtitle">
+            Structured placeholder slots for technical certifications, hackathons, workshops, and coding milestones.
+          </p>
+        </div>
+
+        <div class="credentials-grid reveal">
+          <article class="credential-card">
+            <div class="credential-top">
+              <span class="credential-type">Certification Placeholder</span>
+              <span class="credential-year">2026</span>
+            </div>
+            <h3>[Technical Certification Title]</h3>
+            <p class="credential-issuer">Issuing Organization (e.g., NPTEL / Coursera / AWS)</p>
+            <p class="credential-desc">Add verified course completion details, credential ID, and core software engineering concepts covered.</p>
+          </article>
+
+          <article class="credential-card">
+            <div class="credential-top">
+              <span class="credential-type">Hackathon / Project Showcase</span>
+              <span class="credential-year">2026</span>
+            </div>
+            <h3>[Hackathon or Technical Event Name]</h3>
+            <p class="credential-issuer">Host Institution / Organizer</p>
+            <p class="credential-desc">Document your team role, technical problem solved, and working prototype built during the event.</p>
+          </article>
+
+          <article class="credential-card">
+            <div class="credential-top">
+              <span class="credential-type">Workshop &amp; Skill Track</span>
+              <span class="credential-year">2025 &ndash; 2026</span>
+            </div>
+            <h3>[AI / Web Development Workshop]</h3>
+            <p class="credential-issuer">Department / Technical Club</p>
+            <p class="credential-desc">Highlight hands-on labs completed in Python, Computer Vision, or modern frontend web engineering.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: GITHUB AND CODING PROFILES -->
+    <section class="profiles section" id="profiles" aria-labelledby="profiles-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 / Developer Presence</span>
+          <h2 id="profiles-heading" class="section-title">Explore My Code.</h2>
+        </div>
+
+        <div class="profiles-grid reveal">
+          <!-- GitHub -->
+          <article class="profile-card">
+            <div class="profile-card-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+            </div>
+            <h3>GitHub</h3>
+            <p>Source code repositories, open-source contributions, and engineering project builds.</p>
+            <a href="https://github.com/saranshswaraj" target="_blank" rel="noopener noreferrer" class="profile-link">
+              Visit Profile <span aria-hidden="true">&nearr;</span>
+            </a>
+          </article>
+
+          <!-- LinkedIn -->
+          <article class="profile-card">
+            <div class="profile-card-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </div>
+            <h3>LinkedIn</h3>
+            <p>Academic updates, engineering milestones, and professional network connections.</p>
+            <a href="https://www.linkedin.com/in/saransh-swaraj-914a91352/" target="_blank" rel="noopener noreferrer" class="profile-link">
+              Visit Profile <span aria-hidden="true">&nearr;</span>
+            </a>
+          </article>
+
+          <!-- LeetCode -->
+          <article class="profile-card">
+            <div class="profile-card-icon" aria-hidden="true">
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>LeetCode</h3>
+            <p>Algorithmic problem solving, data structures practice, and coding challenges in Java &amp; Python.</p>
+            <a href="https://leetcode.com/u/p61uNtHsqP/" target="_blank" rel="noopener noreferrer" class="profile-link">
+              Visit Profile <span aria-hidden="true">&nearr;</span>
+            </a>
+          </article>
+    </section>
+
+    <!-- SECTION 9: CONTACT SECTION -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <span class="section-eyebrow">07 / Get in Touch</span>
+            <h2 id="contact-heading" class="section-title">Have an idea? Let's connect.</h2>
+            <p class="contact-description">
+              I'm always interested in connecting with people, discussing technology and exploring opportunities to build meaningful solutions.
+            </p>
+
+            <div class="contact-methods">
+              <a href="mailto:saranshswarajece2604@gmail.com" class="contact-method-item">
+                <span class="contact-method-icon" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="method-label">Email</span>
+                  <span class="method-value">saranshswarajece2604@gmail.com</span>
+                </div>
+              </a>
+
+              <a href="https://github.com/saranshswaraj" target="_blank" rel="noopener noreferrer" class="contact-method-item">
+                <span class="contact-method-icon" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                  </svg>
+                </span>
+                <div>
+                  <span class="method-label">GitHub</span>
+                  <span class="method-value">github.com/saranshswaraj</span>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/saransh-swaraj-914a91352/" target="_blank" rel="noopener noreferrer" class="contact-method-item">
+                <span class="contact-method-icon" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <span class="method-label">LinkedIn</span>
+                  <span class="method-value">linkedin.com/in/saranshswaraj-placeholder</span>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrapper reveal">
+            <form id="contactForm" class="contact-form" data-endpoint="" novalidate>
+              <div class="form-group">
+                <label for="contactName">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="contactName" name="name" placeholder="Jane Doe" required autocomplete="name" />
+                <span class="error-message" id="nameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="contactEmail" name="email" placeholder="jane@company.com" required autocomplete="email" />
+                <span class="error-message" id="emailError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject">Subject <span aria-hidden="true">*</span></label>
+                <input type="text" id="contactSubject" name="subject" placeholder="Software Engineering Opportunity / Collaboration" required />
+                <span class="error-message" id="subjectError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage">Message <span aria-hidden="true">*</span></label>
+                <textarea id="contactMessage" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                <span class="error-message" id="messageError" role="alert"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                <span>Validate &amp; Prepare Message</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 10: FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <span class="brand-logo" aria-hidden="true">SS</span>
+            <span class="brand-name">Saransh Swaraj</span>
+          </a>
+          <p class="footer-tagline">
+            Building meaningful digital experiences through code, creativity and technology.
+          </p>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-group">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://github.com/saranshswaraj" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/saranshswaraj-placeholder" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:saranshswarajece2604@gmail.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-note">Designed and developed with curiosity, creativity and code.</p>
+        <p class="footer-copyright">&copy; <span id="copyrightYear">2026</span> Saransh Swaraj. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT DETAIL MODAL -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div>
+          <span class="modal-badge" id="modalBadge">Project</span>
+          <h3 id="modalTitle" class="modal-title">Project Title</h3>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close project details">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Back-to-Top Floating Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Scroll back to top" title="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Modular ES6 JavaScript -->
+  <script src="js/projects.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
